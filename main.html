@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionLab| Multimedia Studio</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Vision <span>Lab</span></div>
+    <p>Multimedia Image Processing Studio</p>
+    <nav>
+        <a href="#section4">Section 04</a>
+        <a href="#section6">Section 06</a>
+        <a href="#section7">Section 07</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Welcome to VisionLab</h1>
+        <p>Explore Digital Images, Histograms & Color Models</p>
+    </section>
+
+    <section class="upload-card">
+        <h2>Upload Your Image</h2>
+        <p>Select an image to start processing</p>
+        <input type="file" id="imageInput" accept="image/*">
+        <button id="uploadBtn">Upload Image</button>
+        <p id="uploadStatus">No image uploaded yet.</p>
+        <img id="preview" alt="Uploaded Image Preview">
+    </section>
+
+    <!-- SECTION 04 -->
+    <section class="section" id="section4">
+        <div class="section-heading">
+            <span>SECTION 04</span>
+            <h2>Digital Images with OpenCV</h2>
+            <p>Image Cropping, resizing, rescaling and quantization.</p>
+        </div>
+
+        <div class="button-grid">
+           <button data-action="original">Original Image</button>
+           <button data-action="crop">Crop Image</button>
+           <button data-action="resize">Resize Image</button>
+           <button data-action="rescale">Rescale Image</button>
+           <button data-action="quantize">Quantize Image</button>
+
+        </div>
+        <div id="results4" class="results"></div>
+    </section>
+
+
+
+    <!-- SECTION 06 -->
+    <section class="section" id="section6">
+        <div class="section-heading">
+            <span>SECTION 06</span>
+            <h2>Color Models: CMY & CMYK</h2>
+            <p>Understand subtractive color models and color separation.</p>
+        </div>
+
+        <div class="button-grid">
+            <button data-action="cmy">CMY Color Model</button>
+            <button data-action="cmyk">CMYK Color Model</button>
+            <button data-action="hsv">HSV Color Model</button>
+        </div>
+
+        <div class="converter">
+            <h3>Single Pixel RGB to CMYK Converter</h3>
+            <div class="pixel-inputs">
+                <label>Red (0-255)
+                    <input type="number" id="red" min="0" max="255" value="255">
+                </label>
+                <label>Green (0-255)
+                    <input type="number" id="green" min="0" max="255" value="0">
+                </label>
+                <label>Blue (0-255)
+                    <input type="number" id="blue" min="0" max="255" value="0">
+                </label>
+            </div>
+            <button id="convertBtn">Convert RGB to CMYK</button>
+            <div id="converterResult"></div>
+        </div>
+
+        <div id="results6" class="results"></div>
+    </section>
+
+    <!-- SECTION 07 -->
+        <section class="section" id="section7">
+            <div class="section-heading">
+                <span>SECTION 07</span>
+                <h2>2D DCT Image Compression</h2>
+                <p>Compress images using 2D Discrete Cosine Transform (DCT).</p>
+            </div>
+
+            <div class="button-grid">
+                <button data-action="dctCompress">2D DCT Compression</button>
+            </div>
+            <div id="results5" class="results"></div>
+        </section>
+
+</main>
+
+<footer>
+    <h3>VisionLab</h3>
+    <p>Multimedia Systems & Programming</p>
+    <p>Sinai University</p>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
